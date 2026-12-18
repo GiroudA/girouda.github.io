@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Agent M Auto</title></head>
+<body>
+<h1>Autorisation reçue</h1>
+<p>Copie le code ci-dessous et transmets-le à Agent M par le coffre sécurisé, jamais en clair dans un message public.</p>
+<pre id="code"></pre>
+<script>
+const p = new URLSearchParams(location.search);
+document.getElementById("code").textContent = p.get("code") || "Aucun code dans l URL";
+</script>
+</body>
+</html>
